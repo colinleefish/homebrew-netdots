@@ -1,6 +1,6 @@
 cask "netdots" do
-  version "0.1.1"
-  sha256 "078f23383be79ca5317c44fa7e07737afd3353ca9b5c01c2cb01d9ecd3714d6a"
+  version "0.1.2"
+  sha256 "c27fa8633750e6d5710234d1611041e937626f8bd3ba6e4ddc96dd4cfba64285"
 
   url "https://github.com/colinleefish/netdots/releases/download/v#{version}/NetDots-#{version}-macOS.zip"
   name "NetDots"
